@@ -1,1 +1,4 @@
-TEST | Test | TEst |||
+| Syntax      | Description |
+| ----------- | ----------- |
+| Header      | Title       |
+| Paragraph   | Text        |
